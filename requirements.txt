@@ -1,0 +1,10 @@
+# Required
+pandas
+openpyxl
+
+# Optional -- only needed for Pipeline > Download from URL.
+# The pipeline offers to install these the first time you use Download.
+#   yt-dlp
+#   scdl
+# ffmpeg is also needed for Download, but it isn't a Python package:
+#   https://ffmpeg.org/download.html

@@ -1,0 +1,4 @@
+[
+  { "Match": "part of a filename", "Expected": "Magenta" },
+  { "Match": "another track you know", "Expected": "Sky Blue" }
+]
